@@ -1,8 +1,24 @@
-#include <iostream>
 
-using namespace std;
+
+//using namespace std;
+
+namespace f{
+
+    int v();
+
+
+
+}
+
+using namespace f;
+
+
 
 int main(){
-    cout << "Hello World!" << endl;
+    //cout << "Hello World!" << endl;
+
+
+    v();
+
     return 0;
 }
